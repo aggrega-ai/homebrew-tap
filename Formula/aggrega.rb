@@ -8,23 +8,23 @@ class Aggrega < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.4/aggrega-0.10.4-darwin-arm64"
-      sha256 "1097ac7772bd5ea20976a85936ae36615558a3eadea476be320096d6add94079"
+      url "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.5/aggrega-0.10.5-darwin-arm64"
+      sha256 "c27683361d1adf6f9b83844e380e6ed542f7408eb43a106d00c3a9dfc2ef18e2"
     end
     on_intel do
-      url "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.4/aggrega-0.10.4-darwin-amd64"
-      sha256 "2e62fdb5b64bc52b4284f9f147c6a0e1ac1e2e60fd03fcc28aa7826dfcf8cf1c"
+      url "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.5/aggrega-0.10.5-darwin-amd64"
+      sha256 "734451e0cc0e720234a1775bfa666853641f48ead0b234e609676971d00403c1"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.4/aggrega-0.10.4-linux-arm64"
-      sha256 "966e13269dfcff555b9a2a7f3d34a8aa6b39b2389b402d0a534e1a99e85c4d2f"
+      url "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.5/aggrega-0.10.5-linux-arm64"
+      sha256 "37569b49b0301eb9983154607481d85c60daaefe7accbe56259dac2992676370"
     end
     on_intel do
-      url "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.4/aggrega-0.10.4-linux-amd64"
-      sha256 "7951a9ef1ff8dd6cb75b0038bcfd08450bd5bf039d3dfd2933088090291c070b"
+      url "https://github.com/aggrega-ai/aggrega-cli/releases/download/v0.10.5/aggrega-0.10.5-linux-amd64"
+      sha256 "bfdaef05bc2a2920e1cdfc1576ed5c03ee335a88e35090e149d1e02328394ca4"
     end
   end
 
